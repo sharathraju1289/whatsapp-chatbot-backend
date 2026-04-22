@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: whatsapp-chatbot-backend
+    env: docker
+    region: oregon
+    plan: free
+    branch: main
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: 8080
